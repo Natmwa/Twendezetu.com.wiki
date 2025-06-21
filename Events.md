@@ -1,1 +1,0 @@
-We will post upcoming events and shows here 
