@@ -1,0 +1,1 @@
+Where the idea came from and its origin and the founders details
